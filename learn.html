@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14243b">
+<meta name="description" content="技術士第一次試験・上下水道部門のインプット学習。上水道・下水道・水道環境・基礎・適性を学ぶ教材、暗記カード、理解度チェック。">
+<title>インプット学習 | WATER PE LAB</title>
+<style>
+:root{--navy:#14243b;--teal:#087d85;--dark:#20364d;--muted:#708196;--bg:#f4f7fb;--line:#e3eaf1;--good:#108068;--bad:#bd4b4b;--shadow:0 7px 25px rgba(20,46,72,.06)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#25374b;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;line-height:1.8}button,input{font:inherit}button{cursor:pointer}a{color:#047b85}a:hover{text-decoration:underline}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #46c9c5;outline-offset:3px}
+.layout{display:flex;min-height:100dvh}.aside{position:fixed;inset:0 auto 0 0;width:248px;background:var(--navy);padding:30px 19px;color:#c7d9e8;display:flex;flex-direction:column;gap:18px}.logo{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font-size:15px;font-weight:900;letter-spacing:.04em}.logo .mark{background:#087f8d;padding:3px 13px;border-radius:12px;font-size:28px}.aside small{color:#8ea5b9}.aside-label{font-size:11px;color:#7e97ad;font-weight:800;letter-spacing:.12em}.aside a.navlink{color:#ccdae5;text-decoration:none;padding:10px 12px;border-radius:9px;display:block;font-size:13px;font-weight:700}.aside a.navlink:hover,.aside a.navlink.active{background:#24506a;color:#fff}.aside .bottom{margin-top:auto;border-top:1px solid #38536a;padding-top:18px;font-size:11px;line-height:1.8}
+.wrapper{margin-left:248px;min-width:0;flex:1}.top{height:72px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 38px;gap:15px}.top a{font-size:12px;font-weight:800;text-decoration:none}.top .status{font-size:11px;color:#78929d}.content{max-width:1200px;padding:36px 38px 100px;margin:auto}.eyebrow{font-size:11px;color:var(--teal);font-weight:900;letter-spacing:.17em}.title{margin:5px 0;font-size:29px;line-height:1.4;color:#172c43}.lead{font-size:13px;color:var(--muted);margin:6px 0 24px}.hero{background:linear-gradient(112deg,#193049,#0c747e);padding:28px 32px;border-radius:19px;color:white;box-shadow:var(--shadow);margin:22px 0}.hero h2{margin:0 0 9px;font-size:22px}.hero p{margin:0;color:#d6f0f0;font-size:12px;max-width:690px}.hero .pill{display:inline-block;border-radius:100px;background:#ffffff25;padding:4px 11px;font-size:11px;font-weight:900;margin-bottom:12px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:19px 0 25px}.stat{background:#fff;border:1px solid var(--line);border-radius:13px;padding:17px}.stat small{display:block;font-size:11px;color:#8392a2}.stat strong{display:block;font-size:25px;color:#193f4e;line-height:1.5}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:21px 0}.search{min-width:230px;flex:1;max-width:500px;padding:12px 14px;border-radius:10px;border:1px solid #cfdee7;background:white;font-size:14px}.chip{border:1px solid #dbe5eb;background:white;padding:9px 13px;border-radius:10px;color:#556d80;font-size:12px;font-weight:800}.chip.on{background:#0f797d;color:#fff;border-color:#0f797d}.heading{font-size:17px;margin:25px 0 15px;color:#1a3446}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.lesson-card{border:1px solid var(--line);background:white;border-radius:15px;padding:19px;text-align:left;display:flex;flex-direction:column;min-height:200px;box-shadow:var(--shadow);color:inherit}.lesson-card:hover{border-color:#83c8c7;transform:translateY(-1px)}.row{display:flex;justify-content:space-between;gap:8px;align-items:center}.topic{font-size:10px;font-weight:800;background:#e8f5f4;color:#087e7b;padding:4px 10px;border-radius:40px}.topic.sewer{background:#edf1fa;color:#4767a1}.topic.env{background:#eaf5e7;color:#42863e}.topic.base{background:#fff2df;color:#94691f}.topic.ethics{background:#f5eaff;color:#8159a5}.small-muted{font-size:11px;color:#8190a2}.lesson-card h3{font-size:15px;color:#1b3348;line-height:1.5;margin:15px 0 8px}.lesson-card p{font-size:11px;color:#738496;line-height:1.7;margin:0 0 16px;flex:1}.card-link{color:#087e85;font-weight:900;font-size:12px}.progress{background:#e6eef0;border-radius:10px;height:8px;overflow:hidden}.progress>span{display:block;height:100%;background:#18a39d;border-radius:10px}.empty{padding:35px;text-align:center;background:white;border-radius:14px;color:#718093}
+.paper{background:white;border:1px solid #e5ebf2;border-radius:16px;padding:26px 29px;margin:18px 0;box-shadow:var(--shadow)}.paper h2{color:#19384a;font-size:19px;margin:0 0 13px}.paper h3{color:#1c4654;margin:18px 0 9px;font-size:14px}.paper p{font-size:13px;margin:8px 0;line-height:2}.intro{font-size:15px!important;font-weight:700;color:#405369}.items{list-style:none;padding:0;margin:0}.items li{padding:15px 0;border-top:1px solid #edf1f4}.items li:first-child{border:0}.items b{display:block;font-size:14px;color:#174854;margin-bottom:4px}.items div{font-size:13px;color:#516577}.callout{border-radius:11px;padding:17px 18px;background:#ecf7f7;border-left:4px solid #109e9b;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}.example{background:#f4f7fb;border-left-color:#728eaa}.warning{background:#fff7e9;border-left-color:#d19a39}.button{border:0;border-radius:10px;padding:11px 15px;background:#087b81;color:white;font-size:13px;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px}.button:hover{background:#0a666b;text-decoration:none}.button.soft{background:#e6f5f4;color:#087b81}.button.ghost{background:#f0f3f7;color:#49657c}.button.dark{background:#1b3752}.btnrow{display:flex;gap:9px;flex-wrap:wrap;margin:19px 0}.card-study{border:1px solid #cfebeb;background:linear-gradient(145deg,#f3fcfa,#fff);border-radius:15px;padding:25px;min-height:178px;width:100%;text-align:center;color:#174958;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}.card-study strong{font-size:20px;line-height:1.5}.card-study p{margin:0;font-size:14px;color:#3b5c69}.card-study small{font-size:10px;color:#7a9a9b}.mini-options{display:grid;gap:9px;margin:16px 0}.choice{display:block;width:100%;text-align:left;border:1px solid #d9e3eb;background:white;border-radius:10px;padding:13px 14px;color:#3f5469;font-size:13px}.choice:hover{border-color:#18a3a0}.choice.correct{background:#e8f8ef;border-color:#3aa47d;color:#12604e}.choice.wrong{background:#fff0ef;border-color:#d26d6b;color:#a3403e}.feedback{border:1px solid #bfe8d9;background:#effbf4;color:#21624d;padding:15px;border-radius:11px;font-size:13px}.feedback.bad{border-color:#f0caca;background:#fff5f3;color:#8d4540}.navpages{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;margin-top:20px}.resources{font-size:11px;color:#748494;line-height:1.9}.resources a{font-size:11px}.mobile-bottom{display:none}.checkbox-note{display:flex;align-items:center;gap:8px;font-weight:800;color:#1c826d;font-size:13px}.flex-spread{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.ghostlink{font-weight:800;text-decoration:none;font-size:12px}
+@media(max-width:1050px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.aside{width:215px}.wrapper{margin-left:215px}.content{padding:28px 24px 100px}}
+@media(max-width:760px){.aside{display:none}.wrapper{margin:0}.top{height:58px;padding:0 16px}.top .status{display:none}.content{padding:22px 16px 108px}.title{font-size:23px}.lead{font-size:12px}.hero{padding:23px 20px}.hero h2{font-size:19px}.stats{gap:8px}.stat{padding:10px}.stat strong{font-size:22px}.stat small{font-size:10px}.grid{grid-template-columns:1fr}.lesson-card{min-height:160px}.paper{padding:20px 18px}.search{max-width:none;width:100%;min-width:100%}.controls{gap:7px}.chip{padding:8px 10px}.mobile-bottom{position:fixed;bottom:0;left:0;right:0;z-index:10;display:flex;background:#fff;border-top:1px solid #e2e9ef;padding:9px 12px calc(9px + env(safe-area-inset-bottom));gap:8px}.mobile-bottom a{flex:1;text-align:center;text-decoration:none;background:#eef7f7;color:#087d85;border-radius:9px;padding:9px;font-size:12px;font-weight:900}.mobile-bottom a.on{background:#087b81;color:#fff}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="aside">
+<a href="index.html" class="logo"><span class="mark">≋</span><span>WATER PE LAB<br><small>EXAM PREP</small></span></a>
+<div class="aside-label">LEARN & PRACTICE</div>
+<a href="index.html" class="navlink">⌂　ダッシュボード</a>
+<a href="learn.html" class="navlink active">▤　インプット学習</a>
+<a href="index.html?learnCat=all" class="navlink">✎　問題演習</a>
+<a href="index.html#past" class="navlink">▣　過去問・模擬試験</a>
+<div class="bottom">読む → 暗記カード → 理解度チェック → 関連演習。<br>学習の記録はこの端末内に保存されます。</div>
+</aside>
+<div class="wrapper">
+<header class="top"><a href="index.html">←　WATER PE LAB ホーム</a><span class="status">📖 インプット学習｜学習進捗は端末に保存</span></header>
+<main class="content" id="root"><div class="paper">教材を読み込み中…</div></main>
+</div>
+</div>
+<nav class="mobile-bottom"><a href="index.html">⌂ ホーム</a><a href="learn.html" class="on">📖 教材で学ぶ</a><a href="index.html?learnCat=all">✎ 問題演習</a></nav>
+<script src="lessons.js"></script>
+<script>
+(function(){
+"use strict";
+var lessons=window.WATER_LESSONS||[];
+var key="water_pe_lab_lessons_v1";
+var state={done:{},star:{},answers:{}};
+try {var saved=JSON.parse(localStorage.getItem(key)||"null");if(saved && typeof saved==="object"){state={done:saved.done||{},star:saved.star||{},answers:saved.answers||{}}}}catch(err){}
+var current="",filter="すべて",search="",flip=false,termIndex=0;
+var root=document.getElementById("root");
+var categories=["すべて","上水道","下水道","水道環境","基礎","適性","★保存"];
+var catClass={"下水道":"sewer","水道環境":"env","基礎":"base","適性":"ethics"};
+function esc(v){return String(v==null?"":v).replace(/[&<>"']/g,function(x){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[x]})}
+function persist(){try{localStorage.setItem(key,JSON.stringify(state))}catch(e){alert("このブラウザでは学習記録を保存できません。通常のSafariやChromeでお試しください。")}}
+function find(id){return lessons.find(function(l){return l.id===id})}
+function infoChip(l){return '<span class="topic '+(catClass[l.category]||"")+'">'+esc(l.category)+'</span>'}
+function goto(id){if(!find(id)){window.location.hash="";current="";render();return}current=id;termIndex=0;flip=false;history.replaceState(null,"","#"+id);render();window.scrollTo(0,0)}
+function home(){current="";history.replaceState(null,"",location.pathname);render();window.scrollTo(0,0)}
+function countDone(){return lessons.filter(function(l){return !!state.done[l.id]}).length}
+function progress(){return Math.round(100*countDone()/Math.max(1,lessons.length))}
+function renderList(){
+var q=search.trim().toLocaleLowerCase();
+var items=lessons.filter(function(l){
+ var matched=(filter==="すべて"||l.category===filter||(filter==="★保存"&&state.star[l.id]));
+ return matched&&(!q||(l.title+" "+l.intro+" "+l.category+" "+l.sub+" "+l.terms.map(function(t){return t[0]+" "+t[1]}).join(" ")).toLocaleLowerCase().includes(q))
+});
+var h='<div class="eyebrow">THEORY & UNDERSTANDING</div><h1 class="title">インプット学習</h1><p class="lead">公式試験範囲に沿って、重要事項を体系的に学ぶオリジナル教材です。暗記と演習を組み合わせて定着させよう。</p>';
+h+='<div class="hero"><span class="pill">学ぶ → 覚える → 試す</span><h2>知識を理解してから、問題を解く。</h2><p>上水道・下水道・水道環境に加え、基礎科目・適性科目も収録。各単元は解説、重要用語、計算例、確認問題の順で進められます。</p></div>';
+h+='<div class="stats"><div class="stat"><small>学習教材</small><strong>'+lessons.length+'単元</strong></div><div class="stat"><small>学習完了</small><strong>'+countDone()+'単元</strong></div><div class="stat"><small>進捗率</small><strong>'+progress()+'%</strong></div></div><div class="progress"><span style="width:'+progress()+'%"></span></div>';
+h+='<div class="controls"><input id="search" class="search" type="search" placeholder="分野・用語を検索（例：活性汚泥、塩素）" value="'+esc(search)+'" aria-label="教材を検索">';
+categories.forEach(function(c){h+='<button type="button" class="chip '+(filter===c?"on":"")+'" data-filter="'+esc(c)+'">'+esc(c)+'</button>'});
+h+='</div><div class="flex-spread"><h2 class="heading">教材一覧</h2><span class="small-muted">'+items.length+'単元を表示</span></div>';
+if(!items.length)h+='<div class="empty">一致する教材がありません。検索条件を変えてみてください。</div>';
+h+='<div class="grid">';
+items.forEach(function(l){
+h+='<button type="button" class="lesson-card" data-lesson="'+esc(l.id)+'"><div class="row">'+infoChip(l)+'<span class="small-muted">'+(state.done[l.id]?'✓ 学習完了':(state.star[l.id]?'★ 保存済み':'約5〜8分'))+'</span></div><h3>'+esc(l.title)+'</h3><p>'+esc(l.intro)+'</p><span class="card-link">教材を読む　→</span></button>'
+});
+h+='</div><section class="paper resources"><strong>教材の位置づけ</strong><p>このページの説明・確認問題は独自作成した学習教材で、公式試験問題の転載ではありません。法令・水質基準・制度・数値基準は改正され得るため、受験年度の公式資料で確認してください。</p><a href="https://www.engineer.or.jp/c_topics/000/000289.html" target="_blank" rel="noopener noreferrer">日本技術士会：第一次試験の科目・範囲</a> ／ <a href="https://www.engineer.or.jp/c_categories/index02021.html" target="_blank" rel="noopener noreferrer">公式過去問題</a></section>';
+root.innerHTML=h
+}
+function renderLesson(){
+var l=find(current);if(!l){home();return}
+var n=lessons.indexOf(l),a=state.answers[l.id],shown=l.terms[termIndex]||l.terms[0];
+var h='<button type="button" class="button ghost" data-home="1">← 教材一覧に戻る</button>';
+h+='<div class="eyebrow" style="margin-top:22px">LESSON '+(n+1)+' / '+lessons.length+'</div><h1 class="title">'+esc(l.title)+'</h1><p class="lead">'+esc(l.category)+'　／　'+esc(l.sub)+'　・　目安 5〜8分</p>';
+h+='<div class="btnrow"><button class="button '+(state.done[l.id]?"soft":"dark")+'" data-done="1">'+(state.done[l.id]?"✓ 学習済みに登録済み":"✓ この単元を学習済みにする")+'</button><button class="button ghost" data-star="1">'+(state.star[l.id]?"★ 保存を解除":"☆ あとで読む")+'</button></div>';
+h+='<article class="paper"><h2>① まず理解する</h2><p class="intro">'+esc(l.intro)+'</p><h3>重要用語と仕組み</h3><ul class="items">';
+l.terms.forEach(function(t){h+='<li><b>'+esc(t[0])+'</b><div>'+esc(t[1])+'</div></li>'});
+h+='</ul></article>';
+h+='<section class="paper"><h2>② 公式・計算の考え方</h2><div class="callout">'+esc(l.formula)+'</div><h3>解き方・活用例</h3><div class="callout example">'+esc(l.example)+'</div><h3>試験で間違えやすい点</h3><div class="callout warning">'+esc(l.pitfall)+'</div></section>';
+h+='<section class="paper"><div class="flex-spread"><h2>③ 暗記カード</h2><span class="small-muted">'+(termIndex+1)+' / '+l.terms.length+' 枚</span></div><p class="lead">まず用語の意味を頭で説明してから、カードをタップして答え合わせ。</p>';
+h+='<button type="button" data-flip="1" class="card-study" aria-label="暗記カードをめくる"><small>'+(flip?"説明":"用語")+'　｜　タップで裏返す</small><strong>'+esc(flip?shown[1]:shown[0])+'</strong>'+(flip?'<p>'+esc(shown[0])+'</p>':'')+'</button><div class="btnrow"><button class="button ghost" data-card-prev="1">← 前のカード</button><button class="button soft" data-flip="1">'+(flip?"用語に戻す":"答えを見る")+'</button><button class="button ghost" data-card-next="1">次のカード →</button></div></section>';
+h+='<section class="paper"><h2>④ 理解度チェック（1問）</h2><p class="intro">'+esc(l.check.q)+'</p><div class="mini-options">';
+l.check.options.forEach(function(o,i){var cls=(a!==undefined?(i===l.check.answer?" correct":i===a?" wrong":""):"");h+='<button type="button" class="choice'+cls+'" data-answer="'+i+'" '+(a!==undefined?"disabled":"")+'>'+(i+1)+'. '+esc(o)+'</button>'});
+h+='</div>';
+if(a!==undefined){h+='<div class="feedback '+(a===l.check.answer?"":"bad")+'"><strong>'+(a===l.check.answer?"✓ 正解！":"✗ 不正解")+'</strong><div>'+esc(l.check.why)+'</div></div><div class="btnrow"><button class="button ghost" data-retry="1">もう一度解く</button></div>'}
+h+='</section><section class="paper"><h2>⑤ 演習で定着させる</h2><p>ここで学んだ知識を、メインサイトの5択問題で確認しよう。関連分野から10問を出題します。</p><div class="btnrow"><a class="button" href="index.html?learnCat='+encodeURIComponent(l.category)+'&learnSub='+encodeURIComponent(l.sub)+'">この分野の問題を10問解く →</a><a href="index.html" class="button ghost">問題演習ホーム</a></div><p class="small-muted">関連問題は既存の演習問題集から出題します。単元に完全一致する問題がない場合は、同じ科目の問題が対象になります。</p></section>';
+h+='<div class="navpages"><button type="button" class="button ghost" data-home="1">教材一覧に戻る</button><button type="button" class="button soft" data-next-lesson="1">'+(n+1<lessons.length?"次の単元 →":"教材一覧に戻る")+'</button></div>';
+root.innerHTML=h
+}
+function render(){if(!lessons.length){root.innerHTML='<section class="paper">教材を読み込めませんでした。ネットワーク接続を確認して、ページを再読み込みしてください。</section>';return}if(current){renderLesson()}else renderList()}
+function start(id){current=id;goto(id)}
+document.addEventListener("click",function(e){
+var t=e.target.closest("button");if(!t)return;
+if(t.dataset.lesson){start(t.dataset.lesson);return}
+if(t.dataset.home){home();return}
+if(t.dataset.filter){filter=t.dataset.filter;render();return}
+if(t.dataset.done){state.done[current]=!state.done[current];if(!state.done[current])delete state.done[current];persist();render();return}
+if(t.dataset.star){state.star[current]=!state.star[current];if(!state.star[current])delete state.star[current];persist();render();return}
+if(t.dataset.flip){flip=!flip;render();return}
+if(t.dataset.cardNext){var l=find(current);termIndex=(termIndex+1)%l.terms.length;flip=false;render();return}
+if(t.dataset.cardPrev){var l2=find(current);termIndex=(termIndex+l2.terms.length-1)%l2.terms.length;flip=false;render();return}
+if(t.dataset.answer!==undefined){if(state.answers[current]!==undefined)return;state.answers[current]=Number(t.dataset.answer);persist();render();return}
+if(t.dataset.retry){delete state.answers[current];persist();render();return}
+if(t.dataset.nextLesson){var idx=lessons.findIndex(function(l){return l.id===current});if(idx+1<lessons.length)goto(lessons[idx+1].id);else home()}
+});
+document.addEventListener("input",function(e){if(e.target.id==="search"){search=e.target.value;var pos=e.target.selectionStart;renderList();var s=document.getElementById("search");if(s){s.focus();try{s.setSelectionRange(pos,pos)}catch(_){}}}});
+window.addEventListener("hashchange",function(){var id=decodeURIComponent(location.hash.slice(1));if(find(id)){current=id;termIndex=0;flip=false;render()}else{current="";render()}});
+current=find(decodeURIComponent(location.hash.slice(1)))?decodeURIComponent(location.hash.slice(1)):"";render();
+})();
+</script>
+</body>
+</html>
